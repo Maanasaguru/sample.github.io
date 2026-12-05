@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome to the Chaos Club ✨</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="logo" href="#">CHAOS CLUB ✷</a>
+    <button id="themeButton" class="tiny-button">Change the vibe</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">✦ an experimental little corner of the internet ✦</p>
+      <h1>HELLO, <span>CHAOS</span><br>CREATURE!</h1>
+      <p class="intro">A website with absolutely no agenda. Click things. Make a mess. Have fun.</p>
+      <button id="surpriseButton" class="big-button">DO NOT PRESS (press me)</button>
+      <p id="surpriseText" class="surprise-text" aria-live="polite">You have been warned. Probably.</p>
+    </section>
+
+    <section class="playground">
+      <article class="card card-pink">
+        <span class="sticker">01 / RANDOMNESS</span>
+        <h2>Need a sign?</h2>
+        <p id="fortune">The universe is buffering...</p>
+        <button id="fortuneButton" class="card-button">Give me a sign ↗</button>
+      </article>
+
+      <article class="card card-yellow">
+        <span class="sticker">02 / BUTTON THERAPY</span>
+        <h2>Make it louder.</h2>
+        <p>Every click makes this counter more important.</p>
+        <div id="counter" class="counter">0</div>
+        <button id="counterButton" class="card-button">CLICK LIKE YOU MEAN IT</button>
+      </article>
+
+      <article class="card card-blue">
+        <span class="sticker">03 / CREATIVE MODE</span>
+        <h2>Leave a tiny thought.</h2>
+        <input id="thoughtInput" type="text" maxlength="70" placeholder="A thought, a dream, a snack...">
+        <button id="thoughtButton" class="card-button">Add to the wall +</button>
+        <ul id="thoughtList" class="thought-list"></ul>
+      </article>
+    </section>
+
+    <section class="bottom-note">
+      <p>MADE OF PIXELS, IMPULSE & ✷ QUESTIONABLE DECISIONS ✷</p>
+      <button id="confettiButton" class="tiny-button">Launch tiny celebration 🎉</button>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
